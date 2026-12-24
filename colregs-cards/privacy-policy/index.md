@@ -14,7 +14,7 @@ The app never sends this data anywhere. To erase your progress, open the menu on
 
 ## Problem reports
 
-If you tap the bug button on a card or an exam answer and send a report, the app sends your text, the card's id, rule and texts, your exam answer if the report is about one, pictures of the card as your phone shows it, the app version and language, and the phone's system version and model. You see all of it before you send it. The report has no name, email address or other identifier. A report sent from "Report a problem" in the menu has only your text, the app version and language, and the phone's system version and model.
+If you tap the bug button on a card or an exam answer and send a report, the app sends your text, the card's id, rule and texts, your exam answer if the report is about one, pictures of the card as your phone shows it, the app version and language, and the phone's system version and model. You see all of it before you send it. The report has no name, email address or other identifier. A report sent from “Report a problem” in the menu has only your text, the app version and language, and the phone's system version and model.
 
 The report goes through a server on Cloudflare, which emails it to the developer and keeps no copy. The server sees your IP address only to limit spam and does not store it. Without a connection the report can't be sent, and the app keeps no copy of it.
 
